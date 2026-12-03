@@ -30,8 +30,11 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 664902136607
-  numberOfFiles: 36
+  - name: one-photon microscopy technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 590505048047
+  numberOfFiles: 40
+  numberOfSamples: 1
   numberOfSubjects: 4
   schemaKey: AssetsSummary
   species:
@@ -39,13 +42,15 @@ assetsSummary:
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - ImagingPlane
-  - SpatialSeries
-  - PlaneSegmentation
-  - PupilTracking
   - OpticalChannel
-  - ProcessingModule
+  - ImagingPlane
   - EyeTracking
+  - PlaneSegmentation
+  - ProcessingModule
+  - PupilTracking
+  - SpatialSeries
+  - OnePhotonSeries
+  - RoiResponseSeries
 citation: Lohani, Sweyta; Moberly, Andrew H.; Benisty, Hadas; Landa, Boris; Jing,
   Miao; Li, Yulong; Higley, Michael J.; Cardin, Jessica A. (2026) Dual-color mesoscopic
   imaging of both ACh and calcium across the neocortex of awake mice (Version draft)
