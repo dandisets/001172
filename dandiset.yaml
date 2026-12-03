@@ -61,8 +61,10 @@ contributor:
   roleName:
   - dcite:Author
   - dcite:Conceptualization
+  - dcite:Methodology
   - dcite:DataCollector
   - dcite:FormalAnalysis
+  - dcite:FundingAcquisition
   schemaKey: Person
 - affiliation:
   - identifier: https://ror.org/03v76x132
@@ -74,8 +76,10 @@ contributor:
   roleName:
   - dcite:Author
   - dcite:Conceptualization
+  - dcite:Methodology
   - dcite:DataCollector
   - dcite:FormalAnalysis
+  - dcite:FundingAcquisition
   schemaKey: Person
 - affiliation:
   - identifier: https://ror.org/03v76x132
@@ -87,13 +91,11 @@ contributor:
   roleName:
   - dcite:Author
   - dcite:FormalAnalysis
+  - dcite:FundingAcquisition
   schemaKey: Person
 - affiliation:
   - identifier: https://ror.org/03v76x132
     name: Yale University
-    schemaKey: Affiliation
-  - identifier: https://ror.org/03seew607
-    name: Applied Mathematics (United States)
     schemaKey: Affiliation
   identifier: 0000-0003-3472-8828
   includeInCitation: true
@@ -112,6 +114,7 @@ contributor:
   roleName:
   - dcite:Author
   - dcite:Conceptualization
+  - dcite:Methodology
   schemaKey: Person
 - affiliation:
   - identifier: https://ror.org/02v51f717
@@ -129,6 +132,7 @@ contributor:
   roleName:
   - dcite:Author
   - dcite:Conceptualization
+  - dcite:Methodology
   schemaKey: Person
 - affiliation:
   - identifier: https://ror.org/03v76x132
@@ -141,6 +145,7 @@ contributor:
   roleName:
   - dcite:Author
   - dcite:Conceptualization
+  - dcite:Methodology
   - dcite:FundingAcquisition
   - dcite:ContactPerson
   schemaKey: Person
@@ -155,6 +160,7 @@ contributor:
   roleName:
   - dcite:Author
   - dcite:Conceptualization
+  - dcite:Methodology
   - dcite:FundingAcquisition
   - dcite:ContactPerson
   schemaKey: Person
@@ -259,22 +265,44 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2024-08-14T12:41:51.861328+00:00'
-description: "Dual-color mesoscopic imaging of both ACh and calcium across the neocortex
-  of awake mice to investigate their relationships with behavioral variables. We find
-  that higher arousal, categorized by different motor behaviors, is associated with
-  spatiotemporally dynamic patterns of cholinergic modulation and enhanced large-scale
-  network correlations. Overall, our findings demonstrate that ACh provides a highly
-  dynamic and spatially heterogeneous signal that links fluctuations in behavior to
-  the functional reorganization of cortical networks.\n"
+description: "Dual-color mesoscopic imaging of acetylcholine (ACh) and calcium across
+  the dorsal neocortex of awake mice, with simultaneous measures of behavioral state.
+  Mice expressed the ACh sensor ACh3.0 and the red calcium indicator jRCaMP1b throughout
+  the brain after neonatal viral injections, and were imaged through the intact skull
+  while head-fixed and free to run on a wheel. Each session interleaves three excitation
+  wavelengths frame by frame: 470 nm for ACh3.0, 575 nm for jRCaMP1b, and 395 nm,
+  a control channel used to correct both signals for hemodynamic changes. Behavior
+  includes wheel speed and locomotion epochs, pupil diameter and facial movement from
+  a face camera analysed with FaceMap. Sessions are spontaneous activity, visual stimulation
+  with drifting gratings of varying contrast, or air puffs to the back.\n\nEach NWB
+  file contains the raw imaging of the three channels, the hemodynamically corrected
+  DF/F movies, the DF/F averaged over 56 Allen CCFv3 parcels, a data-driven parcellation
+  (LSSC) of the calcium signal with its traces, the behavioral measures and stimulus
+  times, and the face video as a linked file.\n\nThe paper finds that higher arousal,
+  seen in different motor behaviors, is associated with spatiotemporally dynamic patterns
+  of cholinergic modulation and stronger large-scale correlations between cortical
+  areas, and that ACh provides a dynamic and spatially heterogeneous signal linking
+  fluctuations in behavior to the functional reorganization of cortical networks."
 ethicsApproval: []
 id: DANDI:001172/draft
 identifier: DANDI:001172
 keywords:
+- acetylcholine
+- ACh3.0
+- jRCaMP1b
 - calcium imaging
-- ACh imaging
-- cholinergic activity
-- neocortex activity
 - dual-color mesoscopic imaging
+- widefield imaging
+- neocortex
+- cholinergic modulation
+- behavioral state
+- arousal
+- locomotion
+- pupil
+- facial movement
+- cortical networks
+- Allen CCF parcellation
+- mouse
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -283,8 +311,8 @@ name: Dual-color mesoscopic imaging of both ACh and calcium across the neocortex
   awake mice.
 relatedResource:
 - identifier: https://doi.org/10.1038/s41593-022-01202-6
-  name: Dual color mesoscopic imaging reveals spatiotemporally heterogeneous coordination
-    of cholinergic and neocortical activity
+  name: Spatiotemporally heterogeneous coordination of cholinergic and neocortical
+    activity
   relation: dcite:IsDescribedBy
   repository: Nature Neuroscience
   resourceType: dcite:JournalArticle
