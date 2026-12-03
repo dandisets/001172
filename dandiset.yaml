@@ -24,16 +24,16 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: analytical technique
-    schemaKey: MeasurementTechniqueType
   - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
   - name: one-photon microscopy technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 590505048047
-  numberOfFiles: 40
+  numberOfBytes: 592723818272
+  numberOfFiles: 41
   numberOfSamples: 1
   numberOfSubjects: 4
   schemaKey: AssetsSummary
@@ -42,13 +42,13 @@ assetsSummary:
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - OpticalChannel
-  - ImagingPlane
-  - EyeTracking
-  - PlaneSegmentation
   - ProcessingModule
   - PupilTracking
+  - ImagingPlane
   - SpatialSeries
+  - PlaneSegmentation
+  - EyeTracking
+  - OpticalChannel
   - OnePhotonSeries
   - RoiResponseSeries
 citation: Lohani, Sweyta; Moberly, Andrew H.; Benisty, Hadas; Landa, Boris; Jing,
